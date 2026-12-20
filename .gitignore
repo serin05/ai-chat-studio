@@ -1,0 +1,27 @@
+# Secrets & local environment variables (NEVER commit!)
+.env
+.env.local
+.env.*.local
+
+# SQLite databases & local chat dumps
+*.db
+*.sqlite
+*.sqlite3
+ai_history.json
+chat_history.json
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
